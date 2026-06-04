@@ -1,0 +1,32 @@
+# bmstu16.qsf — Quartus, синтез без привязки к плате
+# MAX 10 (типовой набор Quartus Prime Lite)
+
+set_global_assignment -name FAMILY "MAX 10"
+set_global_assignment -name DEVICE 10M08SAU169C8G
+set_global_assignment -name TOP_LEVEL_ENTITY fpga_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 25.1.0
+set_global_assignment -name PROJECT_CREATION_TIME_TIME "2026 05 22"
+set_global_assignment -name LAST_QUARTUS_VERSION "25.1.0 Lite Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+
+# RTL
+set_global_assignment -name VERILOG_FILE ../../rtl/alu.v
+set_global_assignment -name VERILOG_FILE ../../rtl/register_file.v
+set_global_assignment -name VERILOG_FILE ../../rtl/program_counter.v
+set_global_assignment -name VERILOG_FILE ../../rtl/instruction_memory.v
+set_global_assignment -name VERILOG_FILE ../../rtl/data_memory.v
+set_global_assignment -name VERILOG_FILE ../../rtl/control_unit.v
+set_global_assignment -name VERILOG_FILE ../../rtl/cpu_top.v
+set_global_assignment -name VERILOG_FILE ../fpga_top.v
+
+set_global_assignment -name SEARCH_PATH ../../programs
+set_global_assignment -name SDC_FILE bmstu16.sdc
+
+# Без pin assignment — только синтез/ fit для отчёта (плата не требуется)
+
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top

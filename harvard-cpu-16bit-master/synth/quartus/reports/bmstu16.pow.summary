@@ -1,0 +1,12 @@
+Power Analyzer Status : Successful - Sat May 23 18:53:27 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : bmstu16
+Top-level Entity Name : fpga_top
+Family : MAX 10
+Device : 10M08SAU169C8G
+Power Models : Final
+Total Thermal Power Dissipation : 194.82 mW
+Core Dynamic Thermal Power Dissipation : 79.24 mW
+Core Static Thermal Power Dissipation : 110.87 mW
+I/O Thermal Power Dissipation : 4.71 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

@@ -1,0 +1,18 @@
+Fitter Status : Successful - Sat May 23 18:53:15 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : bmstu16
+Top-level Entity Name : fpga_top
+Family : MAX 10
+Device : 10M08SAU169C8G
+Timing Models : Final
+Total logic elements : 5,434 / 8,064 ( 67 % )
+    Total combinational functions : 3,341 / 8,064 ( 41 % )
+    Dedicated logic registers : 4,243 / 8,064 ( 53 % )
+Total registers : 4243
+Total pins : 3 / 130 ( 2 % )
+Total virtual pins : 0
+Total memory bits : 0 / 387,072 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 48 ( 0 % )
+Total PLLs : 0 / 1 ( 0 % )
+UFM blocks : 0 / 1 ( 0 % )
+ADC blocks : 0 / 1 ( 0 % )

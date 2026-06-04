@@ -1,0 +1,8 @@
+QUARTUS_VERSION = "23.1"
+DATE = "2026.05.22"
+
+# Revisions
+
+PROJECT_REVISION = "bmstu16"
+PROJECT_VERSION
+	# Revision export

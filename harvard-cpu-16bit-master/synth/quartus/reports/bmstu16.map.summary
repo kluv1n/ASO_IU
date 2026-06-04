@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Sat May 23 18:51:59 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : bmstu16
+Top-level Entity Name : fpga_top
+Family : MAX 10
+Total logic elements : 7,520
+    Total combinational functions : 3,340
+    Dedicated logic registers : 4,243
+Total registers : 4243
+Total pins : 3
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

@@ -1,0 +1,15 @@
+sim/*.vvp
+sim/wave.vcd
+sim/wave_fib.vcd
+sim/*.log
+*.vcd
+.vivado/
+*.jou
+*.log
+!sim/simulation.log
+!sim/fib_simulation.log
+*.bit
+*.dcp
+Xilinx/
+.quartus/
+output_files/
